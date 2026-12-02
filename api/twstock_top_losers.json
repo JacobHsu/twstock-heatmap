@@ -2,21 +2,24 @@
   "status": "success",
   "data": {
     "otc-bio": [],
+    "otc-computer": [],
     "otc-elec": [],
-    "otc-green": [],
+    "otc-electrical": [],
+    "otc-network": [],
     "otc-opto": [],
-    "tse-auto": [],
-    "tse-bio": [],
+    "otc-otherele": [],
+    "otc-semi": [],
+    "tse-chem": [],
     "tse-computer": [],
-    "tse-construction": [],
     "tse-elec": [],
+    "tse-network": [],
     "tse-opto": [],
     "tse-other": [],
-    "tse-shipping": []
+    "tse-semi": []
   },
   "version": "2.0",
   "market": "taiwan",
   "source": "nstock.tw",
-  "last_updated": "2026-12-01T17:39:30.788016Z",
-  "generated_at": "2026-12-01T17:39:30.788016Z"
+  "last_updated": "2026-12-02T23:02:13.540616Z",
+  "generated_at": "2026-12-02T23:02:13.540616Z"
 }
