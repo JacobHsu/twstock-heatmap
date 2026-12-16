@@ -4,395 +4,395 @@
   "count": 49,
   "data": [
     {
-      "ticker": "3285",
-      "name": "微端",
-      "price": "53.1",
+      "ticker": "6870",
+      "name": "騰雲",
+      "price": "531",
       "change": "-10.00%",
-      "industry": "其他電子",
-      "market": "otc"
-    },
-    {
-      "ticker": "5321",
-      "name": "美而快",
-      "price": "40.45",
-      "change": "-9.91%",
       "industry": "",
       "market": "otc"
     },
     {
-      "ticker": "4979",
-      "name": "華星光",
-      "price": "241",
-      "change": "-9.91%",
-      "industry": "網通",
-      "market": "otc"
-    },
-    {
-      "ticker": "2061",
-      "name": "風青",
-      "price": "36.85",
-      "change": "-9.90%",
-      "industry": "電器",
-      "market": "otc"
-    },
-    {
-      "ticker": "8905",
-      "name": "裕國",
+      "ticker": "8932",
+      "name": "智通*",
       "price": "33.7",
       "change": "-9.89%",
       "industry": "其他",
       "market": "otc"
     },
     {
-      "ticker": "2485",
-      "name": "兆赫",
-      "price": "29.2",
-      "change": "-9.88%",
-      "industry": "網通",
-      "market": "tse"
-    },
-    {
-      "ticker": "6890",
-      "name": "來億-KY",
-      "price": "109.5",
-      "change": "-9.88%",
-      "industry": "",
-      "market": "tse"
-    },
-    {
-      "ticker": "9928",
-      "name": "中視",
-      "price": "10.95",
-      "change": "-9.88%",
-      "industry": "其他",
-      "market": "tse"
-    },
-    {
-      "ticker": "7584",
-      "name": "樂意",
-      "price": "28.9",
-      "change": "-9.40%",
-      "industry": "",
-      "market": "otc"
-    },
-    {
-      "ticker": "6597",
-      "name": "立誠",
-      "price": "54.1",
-      "change": "-9.08%",
-      "industry": "電子組件",
-      "market": "otc"
-    },
-    {
-      "ticker": "2313",
-      "name": "華通",
-      "price": "167",
-      "change": "-8.99%",
-      "industry": "電子組件",
-      "market": "tse"
-    },
-    {
-      "ticker": "5469",
-      "name": "瀚宇博",
-      "price": "62.8",
-      "change": "-8.72%",
-      "industry": "電子組件",
-      "market": "tse"
-    },
-    {
-      "ticker": "5529",
-      "name": "鉅陞",
-      "price": "17.8",
-      "change": "-8.25%",
-      "industry": "營建",
-      "market": "otc"
-    },
-    {
-      "ticker": "6161",
-      "name": "捷波",
-      "price": "44.1",
-      "change": "-8.13%",
-      "industry": "電腦週邊",
-      "market": "otc"
-    },
-    {
-      "ticker": "6150",
-      "name": "撼訊",
-      "price": "81.9",
-      "change": "-7.98%",
-      "industry": "電腦週邊",
-      "market": "otc"
-    },
-    {
-      "ticker": "7722",
-      "name": "LINEPAY",
-      "price": "185.5",
-      "change": "-7.71%",
-      "industry": "",
-      "market": "tse"
-    },
-    {
-      "ticker": "3163",
-      "name": "波若威",
-      "price": "320.5",
-      "change": "-7.50%",
-      "industry": "網通",
-      "market": "otc"
-    },
-    {
-      "ticker": "6945",
-      "name": "圓祥生技",
-      "price": "105.5",
-      "change": "-7.46%",
+      "ticker": "00926",
+      "name": "凱基全球菁英55",
+      "price": "23.58",
+      "change": "-8.60%",
       "industry": "",
       "market": ""
     },
     {
-      "ticker": "1303",
-      "name": "南亞",
-      "price": "186.5",
-      "change": "-7.44%",
+      "ticker": "8472",
+      "name": "納維康",
+      "price": "59.5",
+      "change": "-8.32%",
       "industry": "",
-      "market": "tse"
-    },
-    {
-      "ticker": "6538",
-      "name": "倉和",
-      "price": "182.5",
-      "change": "-7.36%",
-      "industry": "電子組件",
       "market": "otc"
     },
     {
-      "ticker": "5213",
-      "name": "亞昕",
-      "price": "18",
-      "change": "-6.98%",
-      "industry": "營建",
+      "ticker": "00955",
+      "name": "中信日本商社",
+      "price": "14.27",
+      "change": "-8.23%",
+      "industry": "",
+      "market": ""
+    },
+    {
+      "ticker": "5212",
+      "name": "凌網",
+      "price": "52",
+      "change": "-7.47%",
+      "industry": "",
       "market": "otc"
     },
     {
-      "ticker": "3189",
-      "name": "景碩",
-      "price": "389",
-      "change": "-6.94%",
-      "industry": "半導體",
-      "market": "tse"
+      "ticker": "6140",
+      "name": "訊達",
+      "price": "36.25",
+      "change": "-7.05%",
+      "industry": "",
+      "market": "otc"
     },
     {
-      "ticker": "3691",
-      "name": "碩禾",
-      "price": "102",
-      "change": "-6.85%",
+      "ticker": "3297",
+      "name": "杭特",
+      "price": "28",
+      "change": "-6.82%",
       "industry": "光電",
       "market": "otc"
     },
     {
-      "ticker": "3374",
-      "name": "精材",
-      "price": "245.5",
-      "change": "-6.83%",
+      "ticker": "7714",
+      "name": "創泓科技",
+      "price": "204.5",
+      "change": "-6.62%",
+      "industry": "",
+      "market": "otc"
+    },
+    {
+      "ticker": "00971",
+      "name": "野村美國研發龍頭",
+      "price": "15.43",
+      "change": "-6.60%",
+      "industry": "",
+      "market": ""
+    },
+    {
+      "ticker": "7823",
+      "name": "奧義賽博-KY創",
+      "price": "90.2",
+      "change": "-6.14%",
+      "industry": "",
+      "market": ""
+    },
+    {
+      "ticker": "6423",
+      "name": "億而得",
+      "price": "101",
+      "change": "-6.05%",
       "industry": "半導體",
       "market": "otc"
     },
     {
-      "ticker": "3037",
-      "name": "欣興",
-      "price": "564",
-      "change": "-6.78%",
-      "industry": "電子組件",
+      "ticker": "6218",
+      "name": "豪勉",
+      "price": "32.9",
+      "change": "-5.87%",
+      "industry": "網通",
+      "market": "otc"
+    },
+    {
+      "ticker": "6811",
+      "name": "宏碁資訊",
+      "price": "260",
+      "change": "-5.80%",
+      "industry": "",
+      "market": "otc"
+    },
+    {
+      "ticker": "3564",
+      "name": "其陽",
+      "price": "62",
+      "change": "-5.78%",
+      "industry": "網通",
+      "market": "otc"
+    },
+    {
+      "ticker": "7402",
+      "name": "邑錡",
+      "price": "67.9",
+      "change": "-5.69%",
+      "industry": "光電",
+      "market": "otc"
+    },
+    {
+      "ticker": "8099",
+      "name": "大世科",
+      "price": "180.5",
+      "change": "-5.50%",
+      "industry": "",
+      "market": "otc"
+    },
+    {
+      "ticker": "6751",
+      "name": "智聯服務",
+      "price": "72.7",
+      "change": "-5.22%",
+      "industry": "",
+      "market": "otc"
+    },
+    {
+      "ticker": "2615",
+      "name": "萬海",
+      "price": "93",
+      "change": "-5.01%",
+      "industry": "航運",
       "market": "tse"
     },
     {
-      "ticker": "6533",
-      "name": "晶心科",
-      "price": "194.5",
-      "change": "-6.71%",
-      "industry": "半導體",
+      "ticker": "6240",
+      "name": "松崗",
+      "price": "24.15",
+      "change": "-4.92%",
+      "industry": "",
+      "market": "otc"
+    },
+    {
+      "ticker": "6148",
+      "name": "驊宏資",
+      "price": "46.3",
+      "change": "-4.83%",
+      "industry": "",
+      "market": "otc"
+    },
+    {
+      "ticker": "2630",
+      "name": "亞航",
+      "price": "30.65",
+      "change": "-4.81%",
+      "industry": "航運",
       "market": "tse"
     },
     {
-      "ticker": "3665",
-      "name": "貿聯-KY",
-      "price": "1230",
-      "change": "-6.46%",
-      "industry": "其他電子",
-      "market": "tse"
+      "ticker": "6593",
+      "name": "台灣銘板",
+      "price": "35.1",
+      "change": "-4.75%",
+      "industry": "",
+      "market": "otc"
     },
     {
-      "ticker": "9906",
-      "name": "欣巴巴",
-      "price": "26.05",
-      "change": "-6.46%",
-      "industry": "營建",
-      "market": "tse"
-    },
-    {
-      "ticker": "4927",
-      "name": "泰鼎-KY",
-      "price": "31.95",
-      "change": "-6.44%",
-      "industry": "電子組件",
-      "market": "tse"
-    },
-    {
-      "ticker": "3605",
-      "name": "宏致",
-      "price": "97.8",
-      "change": "-6.41%",
-      "industry": "電子組件",
-      "market": "tse"
-    },
-    {
-      "ticker": "1802",
-      "name": "台玻",
-      "price": "54.1",
-      "change": "-6.40%",
-      "industry": "玻璃",
-      "market": "tse"
-    },
-    {
-      "ticker": "3131",
-      "name": "弘塑",
-      "price": "1170",
-      "change": "-6.40%",
+      "ticker": "3285",
+      "name": "微端",
+      "price": "50.6",
+      "change": "-4.71%",
       "industry": "其他電子",
       "market": "otc"
     },
     {
-      "ticker": "3162",
-      "name": "精確",
-      "price": "51.7",
-      "change": "-6.34%",
+      "ticker": "7782",
+      "name": "光速火箭",
+      "price": "19.4",
+      "change": "-4.67%",
+      "industry": "",
+      "market": "otc"
+    },
+    {
+      "ticker": "8906",
+      "name": "花王",
+      "price": "22.75",
+      "change": "-4.61%",
+      "industry": "其他",
+      "market": "otc"
+    },
+    {
+      "ticker": "2729",
+      "name": "瓦城",
+      "price": "118",
+      "change": "-4.45%",
+      "industry": "觀光餐旅",
+      "market": "otc"
+    },
+    {
+      "ticker": "00919",
+      "name": "群益台灣精選高息",
+      "price": "24.82",
+      "change": "-4.39%",
+      "industry": "",
+      "market": ""
+    },
+    {
+      "ticker": "1108",
+      "name": "幸福",
+      "price": "9.95",
+      "change": "-4.33%",
+      "industry": "",
+      "market": "tse"
+    },
+    {
+      "ticker": "1410",
+      "name": "南染",
+      "price": "20.1",
+      "change": "-4.29%",
+      "industry": "",
+      "market": "tse"
+    },
+    {
+      "ticker": "6272",
+      "name": "驊陞",
+      "price": "22.45",
+      "change": "-4.26%",
+      "industry": "電子組件",
+      "market": "tse"
+    },
+    {
+      "ticker": "3379",
+      "name": "彬台",
+      "price": "29.25",
+      "change": "-4.26%",
       "industry": "電機",
       "market": "otc"
     },
     {
-      "ticker": "8046",
-      "name": "南電",
-      "price": "483.5",
-      "change": "-6.30%",
-      "industry": "電子組件",
-      "market": "tse"
-    },
-    {
-      "ticker": "8932",
-      "name": "智通*",
-      "price": "37.4",
-      "change": "-6.27%",
-      "industry": "其他",
-      "market": "otc"
-    },
-    {
-      "ticker": "2221",
-      "name": "大甲",
-      "price": "127.5",
-      "change": "-6.25%",
-      "industry": "其他",
-      "market": "otc"
-    },
-    {
-      "ticker": "8464",
-      "name": "億豐",
-      "price": "321",
-      "change": "-6.14%",
+      "ticker": "8927",
+      "name": "北基",
+      "price": "11.4",
+      "change": "-4.20%",
       "industry": "",
-      "market": "tse"
-    },
-    {
-      "ticker": "6234",
-      "name": "高僑",
-      "price": "35.25",
-      "change": "-6.13%",
-      "industry": "光電",
       "market": "otc"
     },
     {
-      "ticker": "3207",
-      "name": "耀勝",
-      "price": "32.65",
-      "change": "-6.04%",
-      "industry": "電子組件",
+      "ticker": "8234",
+      "name": "新漢",
+      "price": "64.9",
+      "change": "-4.14%",
+      "industry": "電腦週邊",
       "market": "otc"
     },
     {
-      "ticker": "4764",
-      "name": "雙鍵",
-      "price": "73.5",
-      "change": "-6.01%",
-      "industry": "化學",
-      "market": "tse"
-    },
-    {
-      "ticker": "3680",
-      "name": "家登",
-      "price": "346.5",
-      "change": "-5.97%",
-      "industry": "半導體",
-      "market": "otc"
-    },
-    {
-      "ticker": "4958",
-      "name": "臻鼎-KY",
-      "price": "269.5",
-      "change": "-5.93%",
-      "industry": "電子組件",
+      "ticker": "6183",
+      "name": "關貿",
+      "price": "105",
+      "change": "-4.11%",
+      "industry": "",
       "market": "tse"
     },
     {
       "ticker": "8478",
       "name": "東哥遊艇",
-      "price": "111",
-      "change": "-5.93%",
+      "price": "106.5",
+      "change": "-4.05%",
       "industry": "",
       "market": "tse"
     },
     {
-      "ticker": "8054",
-      "name": "安國",
-      "price": "57.4",
-      "change": "-5.90%",
-      "industry": "半導體",
-      "market": "otc"
+      "ticker": "00852L",
+      "name": "國泰美國道瓊正2",
+      "price": "28.37",
+      "change": "-3.90%",
+      "industry": "",
+      "market": ""
     },
     {
-      "ticker": "3581",
-      "name": "博磊",
-      "price": "71.3",
-      "change": "-5.81%",
-      "industry": "半導體",
-      "market": "otc"
-    },
-    {
-      "ticker": "5258",
-      "name": "虹堡",
-      "price": "45.5",
-      "change": "-5.80%",
-      "industry": "電腦週邊",
+      "ticker": "8222",
+      "name": "寶一",
+      "price": "29.75",
+      "change": "-3.88%",
+      "industry": "電機",
       "market": "tse"
     },
     {
-      "ticker": "2409",
-      "name": "友達",
-      "price": "20.45",
-      "change": "-5.76%",
+      "ticker": "8045",
+      "name": "達運光電",
+      "price": "42.3",
+      "change": "-3.86%",
+      "industry": "網通",
+      "market": "tse"
+    },
+    {
+      "ticker": "1808",
+      "name": "潤隆",
+      "price": "36.85",
+      "change": "-3.79%",
+      "industry": "營建",
+      "market": "tse"
+    },
+    {
+      "ticker": "00980T",
+      "name": "平衡凱基美國TOP",
+      "price": "10.73",
+      "change": "-3.77%",
+      "industry": "",
+      "market": ""
+    },
+    {
+      "ticker": "5314",
+      "name": "世紀*",
+      "price": "20.95",
+      "change": "-3.68%",
+      "industry": "其他",
+      "market": "otc"
+    },
+    {
+      "ticker": "2466",
+      "name": "冠西電",
+      "price": "389.5",
+      "change": "-3.59%",
       "industry": "光電",
       "market": "tse"
     },
     {
-      "ticker": "3555",
-      "name": "博士旺",
-      "price": "131",
-      "change": "-5.76%",
-      "industry": "半導體",
+      "ticker": "1470",
+      "name": "大統新創",
+      "price": "23.3",
+      "change": "-3.52%",
+      "industry": "",
+      "market": "tse"
+    },
+    {
+      "ticker": "3718",
+      "name": "中光電投控",
+      "price": "44.3",
+      "change": "-3.49%",
+      "industry": "",
+      "market": ""
+    },
+    {
+      "ticker": "6246",
+      "name": "臺龍",
+      "price": "11.1",
+      "change": "-3.48%",
+      "industry": "光電",
       "market": "otc"
     },
     {
-      "ticker": "6223",
-      "name": "旺矽",
-      "price": "3700",
-      "change": "-5.73%",
-      "industry": "半導體",
+      "ticker": "6496",
+      "name": "科懋",
+      "price": "19.45",
+      "change": "-3.47%",
+      "industry": "生技",
+      "market": "otc"
+    },
+    {
+      "ticker": "2880",
+      "name": "華南金",
+      "price": "39",
+      "change": "-3.35%",
+      "industry": "",
+      "market": "tse"
+    },
+    {
+      "ticker": "5202",
+      "name": "力新",
+      "price": "14.55",
+      "change": "-3.32%",
+      "industry": "",
       "market": "otc"
     }
   ]
