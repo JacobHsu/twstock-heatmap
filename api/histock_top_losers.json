@@ -4,396 +4,396 @@
   "count": 49,
   "data": [
     {
-      "ticker": "6870",
-      "name": "騰雲",
-      "price": "531",
-      "change": "-10.00%",
+      "ticker": "3040",
+      "name": "遠見",
+      "price": "17.5",
+      "change": "-23.58%",
+      "industry": "其他",
+      "market": "tse"
+    },
+    {
+      "ticker": "6957",
+      "name": "裕慶-KY",
+      "price": "446.5",
+      "change": "-9.98%",
+      "industry": "其他",
+      "market": "tse"
+    },
+    {
+      "ticker": "5906",
+      "name": "台南-KY",
+      "price": "33.7",
+      "change": "-7.80%",
       "industry": "",
+      "market": "tse"
+    },
+    {
+      "ticker": "3226",
+      "name": "龍鋒",
+      "price": "45.7",
+      "change": "-6.64%",
+      "industry": "電機",
+      "market": "otc"
+    },
+    {
+      "ticker": "8070",
+      "name": "長華*",
+      "price": "39.95",
+      "change": "-6.11%",
+      "industry": "電子通路",
+      "market": "tse"
+    },
+    {
+      "ticker": "00712",
+      "name": "復華富時不動產",
+      "price": "6.31",
+      "change": "-5.82%",
+      "industry": "",
+      "market": ""
+    },
+    {
+      "ticker": "8466",
+      "name": "美吉吉-KY",
+      "price": "17.8",
+      "change": "-4.30%",
+      "industry": "其他",
+      "market": "tse"
+    },
+    {
+      "ticker": "8482",
+      "name": "商億-KY",
+      "price": "44.05",
+      "change": "-4.24%",
+      "industry": "",
+      "market": "tse"
+    },
+    {
+      "ticker": "00632R",
+      "name": "元大台灣50反1",
+      "price": "11.35",
+      "change": "-4.22%",
+      "industry": "",
+      "market": ""
+    },
+    {
+      "ticker": "00664R",
+      "name": "國泰臺灣加權反1",
+      "price": "1.82",
+      "change": "-4.21%",
+      "industry": "",
+      "market": ""
+    },
+    {
+      "ticker": "00673R",
+      "name": "期元大S&P原油反1",
+      "price": "11.59",
+      "change": "-4.14%",
+      "industry": "",
+      "market": ""
+    },
+    {
+      "ticker": "5907",
+      "name": "大洋-KY",
+      "price": "3.42",
+      "change": "-3.93%",
+      "industry": "",
+      "market": "tse"
+    },
+    {
+      "ticker": "00676R",
+      "name": "富邦臺灣加權反1",
+      "price": "6.25",
+      "change": "-3.85%",
+      "industry": "",
+      "market": ""
+    },
+    {
+      "ticker": "2474",
+      "name": "可成",
+      "price": "200",
+      "change": "-3.61%",
+      "industry": "其他電子",
+      "market": "tse"
+    },
+    {
+      "ticker": "4972",
+      "name": "湯石照明",
+      "price": "10.7",
+      "change": "-3.60%",
+      "industry": "光電",
+      "market": "otc"
+    },
+    {
+      "ticker": "6649",
+      "name": "台生材",
+      "price": "31.25",
+      "change": "-3.25%",
+      "industry": "生技",
+      "market": "otc"
+    },
+    {
+      "ticker": "4160",
+      "name": "訊聯基因",
+      "price": "30.2",
+      "change": "-3.05%",
+      "industry": "生技",
       "market": "otc"
     },
     {
       "ticker": "8932",
       "name": "智通*",
-      "price": "33.7",
-      "change": "-9.89%",
+      "price": "32.7",
+      "change": "-2.97%",
       "industry": "其他",
       "market": "otc"
     },
     {
-      "ticker": "00926",
-      "name": "凱基全球菁英55",
-      "price": "23.58",
-      "change": "-8.60%",
-      "industry": "",
-      "market": ""
-    },
-    {
-      "ticker": "8472",
-      "name": "納維康",
-      "price": "59.5",
-      "change": "-8.32%",
+      "ticker": "6578",
+      "name": "達邦蛋白",
+      "price": "15.15",
+      "change": "-2.88%",
       "industry": "",
       "market": "otc"
     },
     {
-      "ticker": "00955",
-      "name": "中信日本商社",
-      "price": "14.27",
-      "change": "-8.23%",
-      "industry": "",
-      "market": ""
-    },
-    {
-      "ticker": "5212",
-      "name": "凌網",
-      "price": "52",
-      "change": "-7.47%",
-      "industry": "",
-      "market": "otc"
-    },
-    {
-      "ticker": "6140",
-      "name": "訊達",
-      "price": "36.25",
-      "change": "-7.05%",
-      "industry": "",
-      "market": "otc"
-    },
-    {
-      "ticker": "3297",
-      "name": "杭特",
-      "price": "28",
-      "change": "-6.82%",
-      "industry": "光電",
-      "market": "otc"
-    },
-    {
-      "ticker": "7714",
-      "name": "創泓科技",
-      "price": "204.5",
-      "change": "-6.62%",
-      "industry": "",
-      "market": "otc"
-    },
-    {
-      "ticker": "00971",
-      "name": "野村美國研發龍頭",
-      "price": "15.43",
-      "change": "-6.60%",
-      "industry": "",
-      "market": ""
-    },
-    {
-      "ticker": "7823",
-      "name": "奧義賽博-KY創",
-      "price": "90.2",
-      "change": "-6.14%",
-      "industry": "",
-      "market": ""
-    },
-    {
-      "ticker": "6423",
-      "name": "億而得",
-      "price": "101",
-      "change": "-6.05%",
-      "industry": "半導體",
-      "market": "otc"
-    },
-    {
-      "ticker": "6218",
-      "name": "豪勉",
-      "price": "32.9",
-      "change": "-5.87%",
+      "ticker": "7717",
+      "name": "萊德光電-KY",
+      "price": "780",
+      "change": "-2.86%",
       "industry": "網通",
       "market": "otc"
     },
     {
-      "ticker": "6811",
-      "name": "宏碁資訊",
-      "price": "260",
-      "change": "-5.80%",
+      "ticker": "2851",
+      "name": "中再保",
+      "price": "42.75",
+      "change": "-2.84%",
       "industry": "",
-      "market": "otc"
-    },
-    {
-      "ticker": "3564",
-      "name": "其陽",
-      "price": "62",
-      "change": "-5.78%",
-      "industry": "網通",
-      "market": "otc"
-    },
-    {
-      "ticker": "7402",
-      "name": "邑錡",
-      "price": "67.9",
-      "change": "-5.69%",
-      "industry": "光電",
-      "market": "otc"
-    },
-    {
-      "ticker": "8099",
-      "name": "大世科",
-      "price": "180.5",
-      "change": "-5.50%",
-      "industry": "",
-      "market": "otc"
-    },
-    {
-      "ticker": "6751",
-      "name": "智聯服務",
-      "price": "72.7",
-      "change": "-5.22%",
-      "industry": "",
-      "market": "otc"
-    },
-    {
-      "ticker": "2615",
-      "name": "萬海",
-      "price": "93",
-      "change": "-5.01%",
-      "industry": "航運",
       "market": "tse"
     },
     {
-      "ticker": "6240",
-      "name": "松崗",
-      "price": "24.15",
-      "change": "-4.92%",
-      "industry": "",
-      "market": "otc"
-    },
-    {
-      "ticker": "6148",
-      "name": "驊宏資",
-      "price": "46.3",
-      "change": "-4.83%",
-      "industry": "",
-      "market": "otc"
-    },
-    {
-      "ticker": "2630",
-      "name": "亞航",
-      "price": "30.65",
-      "change": "-4.81%",
-      "industry": "航運",
-      "market": "tse"
-    },
-    {
-      "ticker": "6593",
-      "name": "台灣銘板",
-      "price": "35.1",
-      "change": "-4.75%",
-      "industry": "",
-      "market": "otc"
-    },
-    {
-      "ticker": "3285",
-      "name": "微端",
-      "price": "50.6",
-      "change": "-4.71%",
-      "industry": "其他電子",
-      "market": "otc"
-    },
-    {
-      "ticker": "7782",
-      "name": "光速火箭",
-      "price": "19.4",
-      "change": "-4.67%",
-      "industry": "",
-      "market": "otc"
-    },
-    {
-      "ticker": "8906",
-      "name": "花王",
-      "price": "22.75",
-      "change": "-4.61%",
-      "industry": "其他",
-      "market": "otc"
-    },
-    {
-      "ticker": "2729",
-      "name": "瓦城",
-      "price": "118",
-      "change": "-4.45%",
+      "ticker": "4530",
+      "name": "天意能創",
+      "price": "20.2",
+      "change": "-2.65%",
       "industry": "觀光餐旅",
       "market": "otc"
     },
     {
-      "ticker": "00919",
-      "name": "群益台灣精選高息",
-      "price": "24.82",
-      "change": "-4.39%",
+      "ticker": "2015",
+      "name": "豐興",
+      "price": "58.8",
+      "change": "-2.65%",
+      "industry": "",
+      "market": "tse"
+    },
+    {
+      "ticker": "00998A",
+      "name": "主動復華金融股息",
+      "price": "14.77",
+      "change": "-2.64%",
       "industry": "",
       "market": ""
     },
     {
-      "ticker": "1108",
-      "name": "幸福",
-      "price": "9.95",
-      "change": "-4.33%",
-      "industry": "",
-      "market": "tse"
-    },
-    {
-      "ticker": "1410",
-      "name": "南染",
-      "price": "20.1",
-      "change": "-4.29%",
-      "industry": "",
-      "market": "tse"
-    },
-    {
-      "ticker": "6272",
-      "name": "驊陞",
-      "price": "22.45",
-      "change": "-4.26%",
-      "industry": "電子組件",
-      "market": "tse"
-    },
-    {
-      "ticker": "3379",
-      "name": "彬台",
-      "price": "29.25",
-      "change": "-4.26%",
-      "industry": "電機",
-      "market": "otc"
-    },
-    {
-      "ticker": "8927",
-      "name": "北基",
-      "price": "11.4",
-      "change": "-4.20%",
-      "industry": "",
-      "market": "otc"
-    },
-    {
-      "ticker": "8234",
-      "name": "新漢",
-      "price": "64.9",
-      "change": "-4.14%",
-      "industry": "電腦週邊",
-      "market": "otc"
-    },
-    {
-      "ticker": "6183",
-      "name": "關貿",
-      "price": "105",
-      "change": "-4.11%",
-      "industry": "",
-      "market": "tse"
-    },
-    {
-      "ticker": "8478",
-      "name": "東哥遊艇",
-      "price": "106.5",
-      "change": "-4.05%",
-      "industry": "",
-      "market": "tse"
-    },
-    {
-      "ticker": "00852L",
-      "name": "國泰美國道瓊正2",
-      "price": "28.37",
-      "change": "-3.90%",
+      "ticker": "00686R",
+      "name": "群益臺灣加權反1",
+      "price": "1.14",
+      "change": "-2.56%",
       "industry": "",
       "market": ""
     },
     {
-      "ticker": "8222",
-      "name": "寶一",
-      "price": "29.75",
-      "change": "-3.88%",
-      "industry": "電機",
+      "ticker": "1454",
+      "name": "台富",
+      "price": "11.65",
+      "change": "-2.51%",
+      "industry": "",
       "market": "tse"
     },
     {
-      "ticker": "8045",
-      "name": "達運光電",
-      "price": "42.3",
-      "change": "-3.86%",
-      "industry": "網通",
+      "ticker": "00688L",
+      "name": "國泰20年美債正2",
+      "price": "6.3",
+      "change": "-2.48%",
+      "industry": "",
+      "market": ""
+    },
+    {
+      "ticker": "1443",
+      "name": "立益物流",
+      "price": "22",
+      "change": "-2.44%",
+      "industry": "其他",
       "market": "tse"
     },
     {
-      "ticker": "1808",
-      "name": "潤隆",
-      "price": "36.85",
-      "change": "-3.79%",
+      "ticker": "6958",
+      "name": "日盛台駿",
+      "price": "14.15",
+      "change": "-2.41%",
+      "industry": "其他",
+      "market": "tse"
+    },
+    {
+      "ticker": "8033",
+      "name": "雷虎",
+      "price": "121.5",
+      "change": "-2.41%",
+      "industry": "其他",
+      "market": "tse"
+    },
+    {
+      "ticker": "2528",
+      "name": "皇普",
+      "price": "16.55",
+      "change": "-2.36%",
       "industry": "營建",
       "market": "tse"
     },
     {
-      "ticker": "00980T",
-      "name": "平衡凱基美國TOP",
-      "price": "10.73",
-      "change": "-3.77%",
+      "ticker": "2901",
+      "name": "欣欣",
+      "price": "23.1",
+      "change": "-2.33%",
+      "industry": "",
+      "market": "tse"
+    },
+    {
+      "ticker": "4568",
+      "name": "科際精密",
+      "price": "46.2",
+      "change": "-2.33%",
+      "industry": "電機",
+      "market": "otc"
+    },
+    {
+      "ticker": "00680L",
+      "name": "元大美債20正2",
+      "price": "6.32",
+      "change": "-2.32%",
       "industry": "",
       "market": ""
     },
     {
-      "ticker": "5314",
-      "name": "世紀*",
-      "price": "20.95",
-      "change": "-3.68%",
+      "ticker": "2640",
+      "name": "大車隊",
+      "price": "134.5",
+      "change": "-2.18%",
+      "industry": "",
+      "market": "otc"
+    },
+    {
+      "ticker": "4946",
+      "name": "辣椒",
+      "price": "76.7",
+      "change": "-2.17%",
+      "industry": "",
+      "market": "otc"
+    },
+    {
+      "ticker": "6722",
+      "name": "輝創",
+      "price": "27.2",
+      "change": "-2.16%",
+      "industry": "",
+      "market": ""
+    },
+    {
+      "ticker": "6542",
+      "name": "隆中",
+      "price": "25",
+      "change": "-2.15%",
+      "industry": "",
+      "market": "otc"
+    },
+    {
+      "ticker": "8354",
+      "name": "冠好",
+      "price": "13.7",
+      "change": "-2.14%",
       "industry": "其他",
       "market": "otc"
     },
     {
-      "ticker": "2466",
-      "name": "冠西電",
-      "price": "389.5",
-      "change": "-3.59%",
-      "industry": "光電",
-      "market": "tse"
-    },
-    {
-      "ticker": "1470",
-      "name": "大統新創",
-      "price": "23.3",
-      "change": "-3.52%",
-      "industry": "",
-      "market": "tse"
-    },
-    {
-      "ticker": "3718",
-      "name": "中光電投控",
-      "price": "44.3",
-      "change": "-3.49%",
+      "ticker": "6908",
+      "name": "宏碁遊戲-創",
+      "price": "25.3",
+      "change": "-2.13%",
       "industry": "",
       "market": ""
     },
     {
-      "ticker": "6246",
-      "name": "臺龍",
-      "price": "11.1",
-      "change": "-3.48%",
-      "industry": "光電",
+      "ticker": "6753",
+      "name": "龍德造船",
+      "price": "115.5",
+      "change": "-2.12%",
+      "industry": "航運",
+      "market": "tse"
+    },
+    {
+      "ticker": "9962",
+      "name": "有益",
+      "price": "9.71",
+      "change": "-2.12%",
+      "industry": "",
       "market": "otc"
     },
     {
-      "ticker": "6496",
-      "name": "科懋",
-      "price": "19.45",
-      "change": "-3.47%",
-      "industry": "生技",
-      "market": "otc"
+      "ticker": "00969B",
+      "name": "元大零息超長美債",
+      "price": "8.34",
+      "change": "-2.11%",
+      "industry": "",
+      "market": ""
     },
     {
-      "ticker": "2880",
-      "name": "華南金",
-      "price": "39",
-      "change": "-3.35%",
+      "ticker": "00711B",
+      "name": "復華彭博新興債",
+      "price": "15.2",
+      "change": "-2.06%",
+      "industry": "",
+      "market": ""
+    },
+    {
+      "ticker": "1472",
+      "name": "三洋實業",
+      "price": "84",
+      "change": "-1.98%",
+      "industry": "營建",
+      "market": "tse"
+    },
+    {
+      "ticker": "1445",
+      "name": "大宇",
+      "price": "9.08",
+      "change": "-1.94%",
       "industry": "",
       "market": "tse"
     },
     {
-      "ticker": "5202",
-      "name": "力新",
-      "price": "14.55",
-      "change": "-3.32%",
+      "ticker": "3045",
+      "name": "台灣大",
+      "price": "127",
+      "change": "-1.93%",
+      "industry": "網通",
+      "market": "tse"
+    },
+    {
+      "ticker": "2505",
+      "name": "國揚",
+      "price": "15.25",
+      "change": "-1.93%",
+      "industry": "營建",
+      "market": "tse"
+    },
+    {
+      "ticker": "00710B",
+      "name": "復華彭博非投等債",
+      "price": "18.6",
+      "change": "-1.90%",
       "industry": "",
-      "market": "otc"
+      "market": ""
     }
   ]
 }
