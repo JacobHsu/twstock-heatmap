@@ -2,17 +2,17 @@
   "status": "success",
   "data": {
     "otc-elec": [],
-    "otc-network": [],
+    "otc-electrical": [],
+    "otc-opto": [],
     "otc-other": [],
     "otc-semi": [],
+    "tse-computer": [],
     "tse-elec": [],
-    "tse-network": [],
-    "tse-opto": [],
-    "tse-semi": []
+    "tse-electrical": []
   },
   "version": "2.0",
   "market": "taiwan",
   "source": "nstock.tw",
-  "last_updated": "2026-12-18T06:44:10.677729Z",
-  "generated_at": "2026-12-18T06:44:10.677729Z"
+  "last_updated": "2026-12-21T07:25:37.403874Z",
+  "generated_at": "2026-12-21T07:25:37.403874Z"
 }
