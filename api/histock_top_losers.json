@@ -28,6 +28,14 @@
       "market": "tse"
     },
     {
+      "ticker": "6241",
+      "name": "鑫永洋",
+      "price": "25.4",
+      "change": "-9.45%",
+      "industry": "網通",
+      "market": "otc"
+    },
+    {
       "ticker": "4744",
       "name": "皇將",
       "price": "28.3",
@@ -385,14 +393,6 @@
       "price": "22.3",
       "change": "-3.04%",
       "industry": "綠能環保",
-      "market": "otc"
-    },
-    {
-      "ticker": "5601",
-      "name": "台聯櫃",
-      "price": "32.3",
-      "change": "-3.00%",
-      "industry": "航運",
       "market": "otc"
     }
   ]
